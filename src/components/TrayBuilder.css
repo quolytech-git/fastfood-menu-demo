@@ -1,0 +1,288 @@
+.hp-tray {
+  padding: 56px 0 72px;
+}
+
+.hp-tray__card {
+  position: relative;
+  border-radius: var(--hp-radius-lg);
+  border: 1px solid var(--hp-tray-border);
+  background:
+    radial-gradient(ellipse 68% 58% at 50% 42%, rgba(255, 193, 36, 0.1) 0%, rgba(19, 21, 24, 0.96) 72%),
+    var(--hp-surface);
+  padding: 52px 48px 44px;
+}
+
+.hp-tray__sticker {
+  position: absolute;
+  top: -26px;
+  right: 36px;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background-color: var(--hp-yellow);
+  color: var(--hp-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.48);
+  user-select: none;
+  z-index: 3;
+}
+
+.hp-tray__sticker-label {
+  font-family: var(--hp-font-body);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.1em;
+}
+
+.hp-tray__sticker-amount {
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.05;
+}
+
+.hp-tray__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  max-width: 640px;
+  margin: 0 auto 36px;
+}
+
+.hp-tray__subtitle {
+  font-family: var(--hp-font-body);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--hp-muted);
+}
+
+.hp-tray__visuals {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 220px;
+  margin-bottom: 32px;
+}
+
+.hp-tray__item-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 210px;
+  flex: 0 1 210px;
+}
+
+.hp-tray__item-slot--burger {
+  flex: 0 1 260px;
+}
+
+.hp-tray__img {
+  max-height: 100%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 28px rgba(0, 0, 0, 0.58));
+}
+
+.hp-tray__img--burger {
+  max-height: 198px;
+}
+
+.hp-tray__img--fries {
+  max-height: 185px;
+}
+
+.hp-tray__img--shake {
+  max-height: 210px;
+}
+
+.hp-tray__plus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hp-tray__divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.1);
+  margin-bottom: 26px;
+}
+
+.hp-tray__pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 34px;
+}
+
+.hp-tray__pill {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: var(--hp-radius-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: var(--hp-font-body);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--hp-cream);
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.2);
+  transition:
+    background-color 0.35s var(--hp-ease),
+    color 0.35s var(--hp-ease),
+    box-shadow 0.35s var(--hp-ease),
+    transform 0.2s var(--hp-ease);
+}
+
+.hp-tray__pill:hover {
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.45);
+  transform: translateY(-1px);
+}
+
+.hp-tray__pill.is-selected {
+  background-color: var(--hp-yellow);
+  color: var(--hp-bg);
+  box-shadow: inset 0 0 0 1.5px var(--hp-yellow);
+}
+
+.hp-tray__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 8px;
+}
+
+.hp-tray__summary-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hp-tray__selected-name {
+  display: inline-block;
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--hp-cream);
+  text-transform: uppercase;
+}
+
+.hp-tray__summary-sub {
+  font-family: var(--hp-font-body);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--hp-muted);
+}
+
+.hp-tray__summary-cta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hp-tray__price {
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1;
+  color: var(--hp-yellow);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 809px) {
+  .hp-tray {
+    padding: 36px 0 48px;
+  }
+
+  .hp-tray__card {
+    padding: 40px 20px 28px;
+  }
+
+  .hp-tray__sticker {
+    top: -22px;
+    right: 16px;
+    width: 78px;
+    height: 78px;
+  }
+
+  .hp-tray__sticker-label {
+    font-size: 10.5px;
+  }
+
+  .hp-tray__sticker-amount {
+    font-size: 20px;
+  }
+
+  .hp-tray__subtitle {
+    font-size: 15.5px;
+  }
+
+  .hp-tray__visuals {
+    gap: 8px;
+    min-height: 140px;
+    margin-bottom: 24px;
+  }
+
+  .hp-tray__item-slot {
+    height: 120px;
+  }
+
+  .hp-tray__img--burger {
+    max-height: 112px;
+  }
+
+  .hp-tray__img--fries {
+    max-height: 104px;
+  }
+
+  .hp-tray__img--shake {
+    max-height: 120px;
+  }
+
+  .hp-tray__pills {
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .hp-tray__pill {
+    height: 36px;
+    padding: 0 13px;
+    font-size: 14px;
+  }
+
+  .hp-tray__summary {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .hp-tray__summary-cta {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .hp-tray__summary-cta .hp-btn {
+    width: 100%;
+  }
+
+  .hp-tray__price {
+    font-size: 34px;
+  }
+}
