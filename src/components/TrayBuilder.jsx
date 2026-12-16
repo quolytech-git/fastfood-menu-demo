@@ -56,7 +56,9 @@ export function TrayBuilder() {
                     key={selectedBurger.id}
                     src={selectedBurger.image}
                     alt={selectedBurger.name}
-                    className="hp-tray__img hp-tray__img--burger"
+                    className={`hp-tray__img hp-tray__img--burger ${
+                      selectedBurger.localStudio ? 'hp-tray__img--studio' : ''
+                    }`}
                     initial={{ opacity: 0, y: 12, scale: 0.92 }}
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={{ opacity: 0, y: -10, scale: 0.94 }}

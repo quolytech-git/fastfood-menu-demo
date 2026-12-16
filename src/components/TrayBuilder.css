@@ -95,6 +95,12 @@
   max-height: 198px;
 }
 
+.hp-tray__img--studio {
+  border-radius: 18px;
+  -webkit-mask-image: radial-gradient(ellipse 74% 74% at 50% 50%, #000 56%, transparent 98%);
+  mask-image: radial-gradient(ellipse 74% 74% at 50% 50%, #000 56%, transparent 98%);
+}
+
 .hp-tray__img--fries {
   max-height: 185px;
 }
@@ -207,75 +213,91 @@
 
 @media (max-width: 809px) {
   .hp-tray {
-    padding: 36px 0 48px;
+    padding: 40px 0 48px;
   }
 
   .hp-tray__card {
-    padding: 40px 20px 28px;
+    padding: 50px 18px 26px;
   }
 
   .hp-tray__sticker {
     top: -22px;
-    right: 16px;
-    width: 78px;
-    height: 78px;
+    right: 14px;
+    width: 72px;
+    height: 72px;
   }
 
   .hp-tray__sticker-label {
-    font-size: 10.5px;
+    font-size: 10px;
   }
 
   .hp-tray__sticker-amount {
-    font-size: 20px;
+    font-size: 19px;
+  }
+
+  .hp-tray__header {
+    margin-bottom: 24px;
   }
 
   .hp-tray__subtitle {
-    font-size: 15.5px;
+    font-size: 15px;
   }
 
   .hp-tray__visuals {
-    gap: 8px;
-    min-height: 140px;
-    margin-bottom: 24px;
+    gap: 6px;
+    min-height: 116px;
+    margin-bottom: 22px;
   }
 
-  .hp-tray__item-slot {
-    height: 120px;
+  .hp-tray__item-slot,
+  .hp-tray__item-slot--burger {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 112px;
+  }
+
+  .hp-tray__plus svg {
+    width: 16px;
+    height: 16px;
   }
 
   .hp-tray__img--burger {
-    max-height: 112px;
-  }
-
-  .hp-tray__img--fries {
     max-height: 104px;
   }
 
+  .hp-tray__img--fries {
+    max-height: 98px;
+  }
+
   .hp-tray__img--shake {
-    max-height: 120px;
+    max-height: 112px;
   }
 
   .hp-tray__pills {
-    gap: 8px;
-    margin-bottom: 24px;
+    gap: 7px;
+    margin-bottom: 22px;
   }
 
   .hp-tray__pill {
     height: 36px;
-    padding: 0 13px;
-    font-size: 14px;
+    padding: 0 12px;
+    font-size: 13.5px;
   }
 
   .hp-tray__summary {
     flex-direction: column;
     align-items: stretch;
     text-align: center;
-    gap: 18px;
+    gap: 16px;
+  }
+
+  .hp-tray__selected-name {
+    font-size: 24px;
   }
 
   .hp-tray__summary-cta {
     flex-direction: column;
-    gap: 14px;
+    gap: 12px;
   }
 
   .hp-tray__summary-cta .hp-btn {
@@ -283,6 +305,6 @@
   }
 
   .hp-tray__price {
-    font-size: 34px;
+    font-size: 32px;
   }
 }
