@@ -26,7 +26,7 @@ export function FaqSection() {
               is our inbox.
             </p>
             <a
-              href="mailto:hello@hotpress.example"
+              href="mailto:hello@tirona.al"
               className="hp-btn hp-btn--outline hp-btn--lg hp-faq__cta"
             >
               Write to us

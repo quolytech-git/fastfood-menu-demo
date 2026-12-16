@@ -422,91 +422,91 @@ export const TRAY_ASSETS = {
 
 export const LOCATIONS = [
   {
-    id: 'dockside',
-    name: 'DOCKSIDE',
-    status: 'Open until midnight',
-    address: '14 Old Dock Road',
-    daily: '11 am to midnight',
-    seats: '22 stools',
+    id: 'blloku',
+    name: 'BLLOKU',
+    status: 'Open until 2 am',
+    address: 'Rruga Ismail Qemali 14',
+    daily: '11 am to 2 am',
+    seats: '24 stools',
     image:
       'https://framerusercontent.com/images/sGrwKctpaLsSeqvIEkUmHQLMavY.jpg?scale-down-to=1024&width=1500&height=938',
-    mapsUrl: 'https://maps.google.com/?q=14+Old+Dock+Road',
+    mapsUrl: 'https://maps.google.com/?q=Rruga+Ismail+Qemali+14+Tirana',
   },
   {
-    id: 'northgate',
-    name: 'NORTHGATE',
-    status: 'Open until 11 pm',
-    address: '3 Arcade Passage',
-    daily: '11 am to 11 pm',
-    seats: '16 stools',
-    image:
-      'https://framerusercontent.com/images/xEH4Sx20k1lEQNMG0vvK7wctxkI.jpg?scale-down-to=1024&width=1500&height=938',
-    mapsUrl: 'https://maps.google.com/?q=3+Arcade+Passage',
-  },
-  {
-    id: 'eastmarket',
-    name: 'EASTMARKET',
-    status: 'Open until 10 pm',
-    address: '22 Market Square',
-    daily: '11 am to 10 pm',
-    seats: '12 stools',
-    image:
-      'https://framerusercontent.com/images/b4dVqwKhyDKh7S5kcC95dxBAC0.jpg?scale-down-to=1024&width=1500&height=938',
-    mapsUrl: 'https://maps.google.com/?q=22+Market+Square',
-  },
-  {
-    id: 'parkside',
-    name: 'PARKSIDE',
-    status: 'Open until 10 pm',
-    address: '2 Linden Row',
-    daily: 'Noon to 10 pm',
+    id: 'pazari',
+    name: 'PAZARI I RI',
+    status: 'Open until midnight',
+    address: 'Sheshi Avni Rustemi 3',
+    daily: '11 am to midnight',
     seats: '18 stools',
     image:
-      'https://framerusercontent.com/images/jX0G4cvPv7QR4unNZLJFNARlkw.jpg?scale-down-to=1024&width=1500&height=939',
-    mapsUrl: 'https://maps.google.com/?q=2+Linden+Row',
+      'https://framerusercontent.com/images/xEH4Sx20k1lEQNMG0vvK7wctxkI.jpg?scale-down-to=1024&width=1500&height=938',
+    mapsUrl: 'https://maps.google.com/?q=Pazari+i+Ri+Tirana',
   },
   {
-    id: 'oldtown',
-    name: 'OLDTOWN',
-    status: 'Open until 2 am',
-    address: '7 Cooper Lane',
-    daily: '5 pm to 2 am',
+    id: 'liqeni',
+    name: 'LIQENI',
+    status: 'Open until 11 pm',
+    address: 'Rruga Sami Frashëri 42',
+    daily: '11 am to 11 pm',
+    seats: '20 stools',
+    image:
+      'https://framerusercontent.com/images/b4dVqwKhyDKh7S5kcC95dxBAC0.jpg?scale-down-to=1024&width=1500&height=938',
+    mapsUrl: 'https://maps.google.com/?q=Rruga+Sami+Frasheri+42+Tirana',
+  },
+  {
+    id: 'durres',
+    name: 'DURRËS',
+    status: 'Open until midnight',
+    address: 'Shëtitorja Taulantia 9',
+    daily: 'Noon to midnight',
+    seats: '16 stools',
+    image:
+      'https://framerusercontent.com/images/jX0G4cvPv7QR4unNZLJFNARlkw.jpg?scale-down-to=1024&width=1500&height=939',
+    mapsUrl: 'https://maps.google.com/?q=Shetitorja+Taulantia+Durres',
+  },
+  {
+    id: 'shkodra',
+    name: 'SHKODRA',
+    status: 'Open until 11 pm',
+    address: 'Pedonalja Kole Idromeno 7',
+    daily: 'Noon to 11 pm',
     seats: '14 stools',
     image:
       'https://framerusercontent.com/images/Yc0MER72JaHkRiwTSsiDMqJW34.jpg?scale-down-to=1024&width=1500&height=938',
-    mapsUrl: 'https://maps.google.com/?q=7+Cooper+Lane',
+    mapsUrl: 'https://maps.google.com/?q=Rruga+Kole+Idromeno+Shkoder',
   },
 ];
 
 export const GUEST_REVIEWS = [
   {
     id: 'guest-1',
-    quote: '“Best crust in town, and I have tried them all.”',
+    quote: '“Best crust in Tirana, and I have tried them all.”',
     image: 'https://framerusercontent.com/images/COXW6rTaV9iv93y3eTak9eIaCs.jpg?width=496&height=711',
   },
   {
     id: 'guest-2',
-    quote: '“I sit by the flat-top just to watch the press.”',
+    quote: '“I sit by the flat-top in Blloku just to watch the press.”',
     image: 'https://framerusercontent.com/images/ao3poD8gutCIvVOrAzhGlLzLw.jpg?width=496&height=711',
   },
   {
     id: 'guest-3',
-    quote: '“Four burgers in, and I still order the Onion.”',
+    quote: '“Four burgers in, and I still order the Suxhuk.”',
     image: 'https://framerusercontent.com/images/5ygnJzUKTJl5atB1rsod4BkXWY.jpg?width=496&height=711',
   },
   {
     id: 'guest-4',
-    quote: '“Ordered from the train, ready when I walked in.”',
+    quote: '“Ordered from Pazari, ready by the time I walked up.”',
     image: 'https://framerusercontent.com/images/0TPBigjrQFSQhNx0irkskrEErnM.jpg?width=496&height=711',
   },
   {
     id: 'guest-5',
-    quote: '“The fries alone are worth the trip across town.”',
+    quote: '“The halloumi sticks and ajvar dip alone are worth the trip.”',
     image: 'https://framerusercontent.com/images/uKiL4pvTMlUj6BEqvTP1fZwZAE.jpg?width=496&height=711',
   },
   {
     id: 'guest-6',
-    quote: '“My kids measure every burger against this one.”',
+    quote: '“My kids measure every burger in Albania against this one.”',
     image: 'https://framerusercontent.com/images/ZjeACA2UtxjBE0cgPglKVKx9wE.jpg?width=750&height=1000',
   },
 ];
@@ -522,7 +522,7 @@ export const FAQ_ITEMS = [
     id: 'beef-source',
     question: 'Where does the beef come from?',
     answer:
-      'From two farms an hour north of town. The chuck and short rib go through our own grinder before we open.',
+      'From highland pastures in Korça and Dibra. The chuck and short rib go through our own grinder every morning before we open.',
   },
   {
     id: 'no-meat',
@@ -546,7 +546,7 @@ export const FAQ_ITEMS = [
     id: 'catering',
     question: 'Do you cater?',
     answer:
-      'We bring a flat-top and a press to offices and parties from thirty burgers up. Write to us a week ahead.',
+      'We bring a flat-top and a press to offices and parties across Albania from thirty burgers up. Write to us a week ahead.',
   },
 ];
 
@@ -581,8 +581,8 @@ export const FOOTER_COLUMNS = [
   {
     heading: 'VISIT',
     links: [
-      { label: 'Dockside', href: '/#locations' },
-      { label: 'Northgate', href: '/#locations' },
+      { label: 'Blloku', href: '/#locations' },
+      { label: 'Pazari i Ri', href: '/#locations' },
       { label: 'All five locations', href: '/#locations' },
     ],
   },
@@ -591,14 +591,14 @@ export const FOOTER_COLUMNS = [
     links: [
       { label: 'The press', href: '/#press' },
       { label: 'Catering', href: '/#faq' },
-      { label: 'Work with us', href: 'mailto:hello@hotpress.example' },
+      { label: 'Work with us', href: 'mailto:hello@tirona.al' },
     ],
   },
   {
     heading: 'CONTACT',
     links: [
-      { label: '020 555 0142', href: 'tel:0205550142' },
-      { label: 'Write to us', href: 'mailto:hello@hotpress.example' },
+      { label: '+355 4 555 0142', href: 'tel:+35545550142' },
+      { label: 'Write to us', href: 'mailto:hello@tirona.al' },
       { label: 'Hours by location', href: '/#locations' },
     ],
   },
@@ -606,7 +606,7 @@ export const FOOTER_COLUMNS = [
 
 export const LEGAL_PAGES = {
   privacy: {
-    pageTitle: 'Privacy · Hotpress',
+    pageTitle: 'Privacy · Tirona',
     eyebrow: 'LEGAL',
     title: 'PRIVACY',
     lead: 'What we collect when you order, visit or write to us, and what we do with it.',
@@ -614,7 +614,7 @@ export const LEGAL_PAGES = {
     sections: [
       {
         heading: 'WHO WE ARE',
-        body: 'Hotpress Burger Company operates five kitchens across town and the online ordering pages linked from this website. You can reach our privacy contact at hello@hotpress.example or by calling 020 555 0142.',
+        body: 'Tirona Burger Company operates five kitchens across Albania and the online ordering pages linked from this website. You can reach our privacy contact at hello@tirona.al or by calling +355 4 555 0142.',
       },
       {
         heading: 'WHAT WE COLLECT',
@@ -638,15 +638,15 @@ export const LEGAL_PAGES = {
       },
       {
         heading: 'YOUR RIGHTS',
-        body: 'You can request access to, correction of, or deletion of your personal data at any time by writing to hello@hotpress.example.',
+        body: 'You can request access to, correction of, or deletion of your personal data at any time by writing to hello@tirona.al.',
       },
     ],
   },
   terms: {
-    pageTitle: 'Terms · Hotpress',
+    pageTitle: 'Terms · Tirona',
     eyebrow: 'LEGAL',
     title: 'TERMS',
-    lead: 'The rules for ordering online, picking up and paying at Hotpress.',
+    lead: 'The rules for ordering online, picking up and paying at Tirona.',
     meta: 'LAST UPDATED 1 NOVEMBER 2026',
     sections: [
       {
@@ -663,7 +663,7 @@ export const LEGAL_PAGES = {
       },
       {
         heading: 'CHANGES AND CANCELLATIONS',
-        body: 'Because patties go onto hot steel immediately after ordering, please call the kitchen directly on 020 555 0142 if you need to adjust an order.',
+        body: 'Because patties go onto hot steel immediately after ordering, please call the kitchen directly on +355 4 555 0142 if you need to adjust an order.',
       },
       {
         heading: 'ALLERGENS',
@@ -675,7 +675,7 @@ export const LEGAL_PAGES = {
       },
       {
         heading: 'LIABILITY',
-        body: 'Nothing in these terms limits statutory consumer rights under applicable local law.',
+        body: 'Nothing in these terms limits statutory consumer rights under applicable Albanian law.',
       },
       {
         heading: 'CHANGES TO THESE TERMS',
@@ -684,35 +684,35 @@ export const LEGAL_PAGES = {
     ],
   },
   imprint: {
-    pageTitle: 'Imprint · Hotpress',
+    pageTitle: 'Imprint · Tirona',
     eyebrow: 'LEGAL',
     title: 'IMPRINT',
-    lead: 'Who is behind Hotpress and how to reach the company.',
+    lead: 'Who is behind Tirona and how to reach the company.',
     meta: 'LAST UPDATED 1 NOVEMBER 2026',
     sections: [
       {
         heading: 'COMPANY',
-        body: 'Hotpress Burger Company Ltd.\n14 Old Dock Road\nDockside',
+        body: 'Tirona Burger Company Sh.p.k.\nRruga Ismail Qemali 14\nBlloku, Tirana, Albania',
       },
       {
         heading: 'CONTACT',
-        body: 'Telephone: 020 555 0142\nEmail: hello@hotpress.example',
+        body: 'Telephone: +355 4 555 0142\nEmail: hello@tirona.al',
       },
       {
         heading: 'TAX',
-        body: 'VAT ID: HP-2026-0142-BG\nRegistered Commercial Kitchen & Counter Operations',
+        body: 'NUIS: M61204014A\nRegistered Commercial Kitchen & Counter Operations',
       },
       {
         heading: 'RESPONSIBLE FOR CONTENT',
-        body: 'Hotpress Burger Company Management, 14 Old Dock Road.',
+        body: 'Tirona Burger Company Management, Rruga Ismail Qemali 14, Tirana.',
       },
       {
         heading: 'DISPUTE RESOLUTION',
-        body: 'We prefer resolving guest issues directly at the counter or via hello@hotpress.example.',
+        body: 'We prefer resolving guest issues directly at the counter or via hello@tirona.al.',
       },
       {
         heading: 'IMAGE CREDITS',
-        body: 'All product photography, press process renders, and kitchen photography courtesy of Hotpress Burger Company.',
+        body: 'All product photography, press process renders, and kitchen photography courtesy of Tirona Burger Company.',
       },
     ],
   },

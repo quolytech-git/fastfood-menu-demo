@@ -100,7 +100,7 @@ export function GuestsSection() {
           <article key={review.id} className="hp-guest-card">
             <img
               src={review.image}
-              alt="Hotpress guest portrait"
+              alt="Tirona guest portrait"
               loading="lazy"
               className="hp-guest-card__img"
             />

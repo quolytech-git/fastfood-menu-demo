@@ -12,7 +12,7 @@ export function LegalPage({ type }) {
     window.scrollTo({ top: 0, behavior: 'auto' });
     document.title = page.pageTitle;
     return () => {
-      document.title = 'Hotpress · Burgers under pressure';
+      document.title = 'Tirona · Smash burgers under pressure';
     };
   }, [page.pageTitle]);
 
@@ -26,7 +26,7 @@ export function LegalPage({ type }) {
           transition={{ duration: 0.5, ease: HP_EASE }}
         >
           <Link to="/" className="hp-legal__back">
-            ← Back to Hotpress
+            ← Back to Tirona
           </Link>
           <p className="hp-eyebrow">{page.eyebrow}</p>
           <h1 className="hp-display-h2 hp-legal__title">{page.title}</h1>

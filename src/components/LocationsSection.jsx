@@ -51,10 +51,10 @@ export function LocationsSection() {
               />
               <div className="hp-locations__stat-copy">
                 <span className="hp-locations__stat-main">
-                  kitchens across town
+                  kitchens across Albania
                 </span>
                 <span className="hp-locations__stat-sub">
-                  open every day, Oldtown until 2 am
+                  open every day, Blloku until 2 am
                 </span>
               </div>
             </div>

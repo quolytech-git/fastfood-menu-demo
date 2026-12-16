@@ -40,7 +40,7 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.05, ease: HP_EASE }}
         >
-          SMASH BURGERS FROM FIVE KITCHENS IN TOWN
+          SMASH BURGERS FROM FIVE KITCHENS IN ALBANIA
         </motion.p>
 
         <h1 className="hp-hero__title">

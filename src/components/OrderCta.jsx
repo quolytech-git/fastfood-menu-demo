@@ -55,7 +55,7 @@ export function OrderCta() {
               >
                 <img
                   src={ORDER_CTA_ASSETS.boxImage}
-                  alt="Open black Hotpress takeout box"
+                  alt="Open black Tirona takeout box"
                   className="hp-order-cta__box-img"
                   loading="lazy"
                 />
