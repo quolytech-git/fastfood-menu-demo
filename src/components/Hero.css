@@ -117,18 +117,20 @@
 
 .hp-hero__steam {
   position: absolute;
-  width: 340px;
-  max-width: 65%;
   mix-blend-mode: screen;
-  filter: blur(2px);
+  filter: blur(1px);
 }
 
 .hp-hero__steam--1 {
-  transform: translate(-18px, -40px);
+  width: 240px;
+  max-width: 48%;
+  transform: translate(0px, -70px);
 }
 
 .hp-hero__steam--2 {
-  transform: translate(24px, -60px);
+  width: 420px;
+  max-width: 78%;
+  transform: translate(0px, -10px);
 }
 
 .hp-hero__burger {

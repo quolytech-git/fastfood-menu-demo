@@ -15,8 +15,8 @@ export const HERO_ASSETS = {
     name: 'The Green',
     src: 'https://framerusercontent.com/images/S3XHwXBDWPXp4Iv1xOH8HTUBbhs.webp?scale-down-to=512&width=1091&height=931',
   },
-  steamPrimary: 'https://framerusercontent.com/images/GWFpSIrq7IyGHGXlw9yde1Agn8.webp',
-  steamSecondary: 'https://framerusercontent.com/images/Volv99UPu3VI2OOdwsYnuKJOw.webp',
+  steamPrimary: 'https://framerusercontent.com/images/41CLxbD48zlgb4G08fhBgKP6Ho.webp',
+  steamSecondary: 'https://framerusercontent.com/images/mE4ub9eHjXkEV2vtUCzM2NDdCQ.webp',
 };
 
 export const NAV_LINKS = [
