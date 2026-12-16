@@ -1,0 +1,175 @@
+.hp-order-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px 26px;
+  border-radius: var(--hp-radius-lg);
+  background-color: var(--hp-surface);
+  border: 1px solid var(--hp-border-soft);
+}
+
+.hp-order-controls__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.hp-order-controls__segmented {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px;
+  border-radius: var(--hp-radius-pill);
+  background-color: var(--hp-bg);
+  border: 1px solid var(--hp-border-soft);
+  gap: 4px;
+}
+
+.hp-order-controls__seg-btn {
+  position: relative;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: var(--hp-radius-pill);
+  font-family: var(--hp-font-body);
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(245, 242, 234, 0.72);
+  transition: color 0.2s var(--hp-ease);
+}
+
+.hp-order-controls__seg-btn:hover {
+  color: var(--hp-cream);
+}
+
+.hp-order-controls__seg-btn.is-active {
+  color: var(--hp-bg);
+}
+
+.hp-order-controls__seg-bg {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--hp-radius-pill);
+  background-color: var(--hp-yellow);
+  z-index: 0;
+}
+
+.hp-order-controls__seg-label {
+  position: relative;
+  z-index: 1;
+}
+
+.hp-order-controls__kitchen-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--hp-font-body);
+  font-size: 14px;
+  color: var(--hp-muted);
+}
+
+.hp-order-controls__kitchen-info strong {
+  color: var(--hp-cream);
+}
+
+.hp-order-controls__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--hp-green);
+  box-shadow: 0 0 0 3px rgba(87, 196, 107, 0.22);
+  flex-shrink: 0;
+}
+
+.hp-order-controls__kitchens {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.hp-order-controls__kitchen-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background-color: var(--hp-bg);
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  text-align: left;
+  transition:
+    border-color 0.25s var(--hp-ease),
+    background-color 0.25s var(--hp-ease),
+    transform 0.2s var(--hp-ease);
+}
+
+.hp-order-controls__kitchen-pill:hover {
+  border-color: rgba(255, 255, 255, 0.28);
+  transform: translateY(-1px);
+}
+
+.hp-order-controls__kitchen-pill.is-selected {
+  border-color: var(--hp-yellow);
+  background-color: rgba(255, 193, 36, 0.08);
+}
+
+.hp-order-controls__kitchen-name {
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.05;
+  color: var(--hp-cream);
+  text-transform: uppercase;
+}
+
+.hp-order-controls__kitchen-pill.is-selected .hp-order-controls__kitchen-name {
+  color: var(--hp-yellow);
+}
+
+.hp-order-controls__kitchen-addr {
+  font-family: var(--hp-font-body);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--hp-subtle);
+}
+
+@media (max-width: 1080px) {
+  .hp-order-controls__kitchens {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 809px) {
+  .hp-order-controls {
+    padding: 18px 16px;
+    gap: 14px;
+  }
+
+  .hp-order-controls__segmented {
+    width: 100%;
+  }
+
+  .hp-order-controls__seg-btn {
+    flex: 1;
+    padding: 0 12px;
+    font-size: 13.5px;
+  }
+
+  .hp-order-controls__kitchens {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 8px;
+    padding-bottom: 2px;
+  }
+
+  .hp-order-controls__kitchens::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hp-order-controls__kitchen-pill {
+    flex: 0 0 auto;
+    min-width: 146px;
+  }
+}
