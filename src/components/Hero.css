@@ -190,39 +190,67 @@
 
 @media (max-width: 809px) {
   .hp-hero {
-    padding-top: 108px;
-    padding-bottom: 36px;
+    padding-top: 104px;
+    padding-bottom: 32px;
+  }
+
+  .hp-hero__eyebrow {
+    font-size: 11.5px;
+    letter-spacing: 0.12em;
+    max-width: 320px;
+    margin-bottom: 14px;
   }
 
   .hp-hero__title {
     line-height: 0.9;
-    margin-bottom: 24px;
+    margin-bottom: 22px;
   }
 
   .hp-hero__ctas {
+    width: 100%;
+    max-width: 360px;
     margin-bottom: 24px;
   }
 
+  .hp-hero__ctas .hp-btn {
+    flex: 1 1 140px;
+    height: 48px;
+    padding: 0 18px;
+    font-size: 14px;
+  }
+
   .hp-hero__stage {
-    height: 240px;
+    height: clamp(200px, 54vw, 250px);
   }
 
   .hp-hero__burger--center {
-    width: 245px;
+    width: clamp(210px, 58vw, 255px);
     max-width: 64vw;
   }
 
   .hp-hero__burger--left {
-    width: 185px;
+    width: clamp(155px, 43vw, 190px);
     max-width: 48vw;
-    left: -12px;
+    left: -10px;
     bottom: 14px;
   }
 
   .hp-hero__burger--right {
-    width: 185px;
+    width: clamp(155px, 43vw, 190px);
     max-width: 48vw;
-    right: -12px;
+    right: -10px;
     bottom: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hp-hero__ctas {
+    flex-direction: column;
+    max-width: 280px;
+  }
+
+  .hp-hero__ctas .hp-btn {
+    width: 100%;
+    flex: none;
   }
 }
