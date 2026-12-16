@@ -1,0 +1,248 @@
+.hp-press {
+  position: relative;
+  height: 360vh;
+  background-color: var(--hp-bg);
+}
+
+.hp-press__sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.hp-press__glow {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  transform: translate(-50%, -50%);
+  width: 560px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 193, 36, 0.16) 0%, rgba(255, 193, 36, 0) 70%);
+  filter: blur(36px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hp-press__track {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 300vw;
+  height: 100%;
+  will-change: transform;
+}
+
+.hp-press__chapter {
+  width: 100vw;
+  height: 100%;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 84px 24px 40px;
+  gap: 28px;
+}
+
+.hp-press__stage {
+  position: relative;
+  width: 100%;
+  max-width: 980px;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hp-press__word-wrap {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  user-select: none;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hp-press__word {
+  grid-area: 1 / 1;
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: clamp(104px, 19vw, 248px);
+  line-height: 0.85;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hp-press__word--outline {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--hp-yellow);
+}
+
+.hp-press__word--fill {
+  color: var(--hp-yellow);
+}
+
+.hp-press__visual {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.hp-press__visual--ball {
+  position: absolute;
+  width: 320px;
+  max-width: 58vw;
+}
+
+.hp-press__visual--press {
+  position: absolute;
+  width: 400px;
+  max-width: 68vw;
+}
+
+.hp-press__visual img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 28px 42px rgba(0, 0, 0, 0.72));
+}
+
+.hp-press__steam-wrap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hp-press__steam {
+  position: absolute;
+  width: 340px;
+  max-width: 62vw;
+  mix-blend-mode: screen;
+  filter: blur(2px);
+}
+
+.hp-press__steam--alt {
+  transform: translate(28px, -24px);
+}
+
+.hp-press__stack-layers {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.hp-press__stack-layer {
+  position: absolute;
+  max-width: 320px;
+  height: auto;
+  filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.45));
+  will-change: transform;
+}
+
+/* 3-column micro-specs bar */
+.hp-press__specs {
+  width: 100%;
+  max-width: 720px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  text-align: center;
+}
+
+.hp-press__spec {
+  padding: 4px 18px;
+  position: relative;
+}
+
+.hp-press__spec + .hp-press__spec::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 36px;
+  background-color: var(--hp-border);
+}
+
+.hp-press__spec-title {
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: var(--hp-yellow);
+  margin-bottom: 5px;
+}
+
+.hp-press__spec-sub {
+  font-family: var(--hp-font-body);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--hp-cream);
+  opacity: 0.62;
+}
+
+@media (max-width: 809px) {
+  .hp-press {
+    height: 300vh;
+  }
+
+  .hp-press__chapter {
+    padding: 76px 20px 32px;
+    gap: 20px;
+  }
+
+  .hp-press__stage {
+    height: 320px;
+  }
+
+  .hp-press__word {
+    font-size: clamp(78px, 24vw, 140px);
+  }
+
+  .hp-press__word--outline {
+    -webkit-text-stroke: 1.5px var(--hp-yellow);
+  }
+
+  .hp-press__visual--ball {
+    width: 220px;
+  }
+
+  .hp-press__visual--press {
+    width: 280px;
+  }
+
+  .hp-press__stack-layer {
+    max-width: 225px;
+  }
+
+  .hp-press__spec {
+    padding: 4px 8px;
+  }
+
+  .hp-press__spec-title {
+    font-size: 14px;
+  }
+
+  .hp-press__spec-sub {
+    font-size: 11.5px;
+  }
+}
