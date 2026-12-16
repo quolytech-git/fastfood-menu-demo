@@ -46,7 +46,7 @@ export function MenuSection() {
         <Reveal className="hp-menu__header">
           <h2 className="hp-display-h2">
             CHOOSE FROM{' '}
-            <span className="hp-display-h2--accent">NINE BURGERS.</span>
+            <span className="hp-display-h2--accent">TWELVE BURGERS.</span>
           </h2>
 
           <div className="hp-menu__tabs" role="tablist" aria-label="Menu categories">
@@ -121,7 +121,7 @@ export function MenuSection() {
                     loading="lazy"
                     className={`hp-menu-card__img ${
                       activeTab === 'Shakes' ? 'hp-menu-card__img--tall' : ''
-                    }`}
+                    } ${item.localStudio ? 'hp-menu-card__img--studio' : ''}`}
                   />
                 </div>
 

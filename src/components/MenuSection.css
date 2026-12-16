@@ -166,6 +166,12 @@
   max-height: 212px;
 }
 
+.hp-menu-card__img--studio {
+  border-radius: 18px;
+  -webkit-mask-image: radial-gradient(ellipse 74% 74% at 50% 50%, #000 56%, transparent 98%);
+  mask-image: radial-gradient(ellipse 74% 74% at 50% 50%, #000 56%, transparent 98%);
+}
+
 .hp-menu-card:hover .hp-menu-card__img {
   transform: scale(1.04) translateY(-3px);
 }
