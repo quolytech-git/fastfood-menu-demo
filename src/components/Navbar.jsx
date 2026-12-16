@@ -69,7 +69,7 @@ export function Navbar({ isMobileOpen, onToggleMobile }) {
     <header className={`hp-nav ${scrolled ? 'hp-nav--scrolled' : ''}`}>
       <div className="hp-nav__inner">
         <a
-          href="#top"
+          href="/#top"
           className="hp-nav__brand"
           onClick={(e) => handleAnchorClick(e, '#top')}
           aria-label="Hotpress home"
@@ -84,7 +84,7 @@ export function Navbar({ isMobileOpen, onToggleMobile }) {
             return (
               <a
                 key={item.href}
-                href={item.href}
+                href={`/${item.href}`}
                 onClick={(e) => handleAnchorClick(e, item.href)}
                 className={`hp-nav__link ${isActive ? 'is-active' : ''}`}
               >
