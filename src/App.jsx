@@ -14,6 +14,8 @@ import { FaqSection } from './components/FaqSection';
 import { OrderCta } from './components/OrderCta';
 import { Footer } from './components/Footer';
 import { LegalPage } from './pages/LegalPage';
+import { OrderPage } from './pages/OrderPage';
+import { CartProvider } from './context/CartContext';
 
 function HomePage() {
   const { hash } = useLocation();
@@ -54,26 +56,29 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
-        <Navbar
-          isMobileOpen={isMobileMenuOpen}
-          onToggleMobile={() => setIsMobileMenuOpen((open) => !open)}
-        />
-        <MobileMenu
-          isOpen={isMobileMenuOpen}
-          onClose={() => setIsMobileMenuOpen(false)}
-        />
+      <CartProvider>
+        <BrowserRouter>
+          <Navbar
+            isMobileOpen={isMobileMenuOpen}
+            onToggleMobile={() => setIsMobileMenuOpen((open) => !open)}
+          />
+          <MobileMenu
+            isOpen={isMobileMenuOpen}
+            onClose={() => setIsMobileMenuOpen(false)}
+          />
 
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/legal/privacy" element={<LegalPage type="privacy" />} />
-          <Route path="/legal/terms" element={<LegalPage type="terms" />} />
-          <Route path="/legal/imprint" element={<LegalPage type="imprint" />} />
-          <Route path="*" element={<Navigate to="/" replace />} />
-        </Routes>
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/order" element={<OrderPage />} />
+            <Route path="/legal/privacy" element={<LegalPage type="privacy" />} />
+            <Route path="/legal/terms" element={<LegalPage type="terms" />} />
+            <Route path="/legal/imprint" element={<LegalPage type="imprint" />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
 
-        <Footer />
-      </BrowserRouter>
+          <Footer />
+        </BrowserRouter>
+      </CartProvider>
     </MotionConfig>
   );
 }
