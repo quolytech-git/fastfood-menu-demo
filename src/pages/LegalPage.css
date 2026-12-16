@@ -79,6 +79,17 @@
   white-space: pre-line;
 }
 
+.hp-legal__inline-link {
+  color: var(--hp-yellow);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hp-legal__inline-link:hover {
+  color: var(--hp-yellow-hover);
+}
+
 @media (max-width: 809px) {
   .hp-legal {
     padding: 112px 0 64px;

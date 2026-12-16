@@ -5,6 +5,27 @@ import { LEGAL_PAGES } from '../data/hotpressData';
 import { HP_EASE } from '../components/MotionPrimitives';
 import './LegalPage.css';
 
+function renderLegalBody(body) {
+  const urlRegex = /(https:\/\/[^\s]+)/g;
+  const parts = body.split(urlRegex);
+  return parts.map((part, idx) => {
+    if (part.startsWith('https://')) {
+      return (
+        <a
+          key={idx}
+          href={part}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hp-legal__inline-link"
+        >
+          {part}
+        </a>
+      );
+    }
+    return part;
+  });
+}
+
 export function LegalPage({ type }) {
   const page = LEGAL_PAGES[type] || LEGAL_PAGES.privacy;
 
@@ -38,7 +59,7 @@ export function LegalPage({ type }) {
           {page.sections.map((section) => (
             <section key={section.heading} className="hp-legal__section">
               <h2 className="hp-legal__section-heading">{section.heading}</h2>
-              <p className="hp-legal__section-body">{section.body}</p>
+              <p className="hp-legal__section-body">{renderLegalBody(section.body)}</p>
             </section>
           ))}
         </div>
