@@ -250,7 +250,7 @@
   }
 
   .hp-press__word {
-    font-size: clamp(70px, 21vw, 130px);
+    font-size: clamp(84px, 24vw, 136px);
   }
 
   .hp-press__word--outline {
@@ -258,7 +258,7 @@
   }
 
   .hp-press__visual--ball {
-    width: clamp(150px, 42vw, 195px);
+    width: clamp(120px, 34vw, 165px);
   }
 
   .hp-press__iron {
