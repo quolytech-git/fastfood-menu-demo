@@ -68,10 +68,10 @@ export function Navbar({ isMobileOpen, onToggleMobile }) {
           href="/#top"
           className="hp-nav__brand"
           onClick={(e) => handleAnchorClick(e, '#top')}
-          aria-label="Hotpress home"
+          aria-label="Tirona home"
         >
           <BurgerPressIcon size={24} color="#ffc124" className="hp-nav__logo-icon" />
-          <span className="hp-nav__wordmark">HOTPRESS</span>
+          <span className="hp-nav__wordmark">TIRONA</span>
         </a>
 
         <nav className="hp-nav__links" aria-label="Main navigation">
