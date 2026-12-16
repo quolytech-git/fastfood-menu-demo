@@ -32,11 +32,7 @@ export function MobileMenu({ isOpen, onClose }) {
     onClose();
 
     if (location.pathname !== '/') {
-      navigate('/');
-      setTimeout(() => {
-        const el = document.getElementById(id);
-        if (el) el.scrollIntoView({ behavior: 'smooth' });
-      }, 120);
+      navigate(`/#${id}`);
       return;
     }
 

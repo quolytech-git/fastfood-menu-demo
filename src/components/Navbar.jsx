@@ -50,11 +50,7 @@ export function Navbar({ isMobileOpen, onToggleMobile }) {
     e.preventDefault();
     const id = href.replace('#', '');
     if (location.pathname !== '/') {
-      navigate('/');
-      setTimeout(() => {
-        const target = document.getElementById(id);
-        if (target) target.scrollIntoView({ behavior: 'smooth' });
-      }, 80);
+      navigate(`/#${id}`);
       return;
     }
     const target = document.getElementById(id);

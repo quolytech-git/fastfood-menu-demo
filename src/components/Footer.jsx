@@ -15,11 +15,7 @@ export function Footer() {
     const id = href.replace('/#', '');
 
     if (location.pathname !== '/') {
-      navigate('/');
-      setTimeout(() => {
-        const el = document.getElementById(id);
-        if (el) el.scrollIntoView({ behavior: 'smooth' });
-      }, 100);
+      navigate(`/#${id}`);
       return;
     }
 
