@@ -148,7 +148,6 @@ export function OrderMenuGrid() {
                   <img
                     src={item.image}
                     alt={item.name}
-                    loading="lazy"
                     className={`hp-order-card__img ${
                       activeTab === 'Shakes' ? 'hp-order-card__img--tall' : ''
                     } ${item.localStudio ? 'hp-menu-card__img--studio' : ''}`}
