@@ -1,0 +1,228 @@
+.hp-menu {
+  padding: 96px 0 64px;
+}
+
+.hp-menu__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.hp-menu__tabs {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px;
+  border-radius: var(--hp-radius-pill);
+  background-color: var(--hp-surface);
+  border: 1px solid var(--hp-border-soft);
+  gap: 4px;
+}
+
+.hp-menu__tab {
+  position: relative;
+  height: 48px;
+  padding: 0 26px;
+  border-radius: var(--hp-radius-pill);
+  font-family: var(--hp-font-body);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1;
+  color: rgba(245, 242, 234, 0.72);
+  transition: color 0.2s var(--hp-ease);
+}
+
+.hp-menu__tab:hover {
+  color: var(--hp-cream);
+}
+
+.hp-menu__tab.is-active {
+  color: var(--hp-bg);
+}
+
+.hp-menu__tab-bg {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--hp-radius-pill);
+  background-color: var(--hp-yellow);
+  z-index: 0;
+}
+
+.hp-menu__tab-label {
+  position: relative;
+  z-index: 1;
+}
+
+.hp-menu__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.hp-menu-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--hp-surface);
+  border: 1px solid var(--hp-border-soft);
+  border-radius: var(--hp-radius-lg);
+  padding: 24px 26px 28px;
+  min-height: 416px;
+  overflow: hidden;
+  transition:
+    border-color 0.3s var(--hp-ease),
+    transform 0.35s var(--hp-ease),
+    background-color 0.3s var(--hp-ease);
+}
+
+.hp-menu-card:hover {
+  border-color: rgba(255, 193, 36, 0.25);
+  transform: translateY(-4px);
+}
+
+.hp-menu-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hp-menu-card__index {
+  font-family: var(--hp-font-body);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--hp-subtle);
+}
+
+.hp-menu-card__price-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hp-menu-card__vegan {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: var(--hp-radius-pill);
+  background-color: var(--hp-green-bg);
+  color: var(--hp-green);
+  font-family: var(--hp-font-body);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hp-menu-card__price {
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 1;
+  color: var(--hp-yellow);
+}
+
+.hp-menu-card__media {
+  position: relative;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 12px 0;
+}
+
+.hp-menu-card__glow {
+  position: absolute;
+  width: 190px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 193, 36, 0.12) 0%, rgba(255, 193, 36, 0) 72%);
+  filter: blur(18px);
+  pointer-events: none;
+  transition: opacity 0.35s var(--hp-ease), transform 0.35s var(--hp-ease);
+}
+
+.hp-menu-card:hover .hp-menu-card__glow {
+  transform: scale(1.12);
+}
+
+.hp-menu-card__img {
+  position: relative;
+  z-index: 1;
+  max-height: 196px;
+  max-width: 88%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 26px rgba(0, 0, 0, 0.58));
+  transition: transform 0.45s var(--hp-ease);
+}
+
+.hp-menu-card__img--tall {
+  max-height: 212px;
+}
+
+.hp-menu-card:hover .hp-menu-card__img {
+  transform: scale(1.04) translateY(-3px);
+}
+
+.hp-menu-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hp-menu-card__title {
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: 33px;
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--hp-cream);
+}
+
+.hp-menu-card__desc {
+  font-family: var(--hp-font-body);
+  font-weight: 400;
+  font-size: 15.5px;
+  line-height: 1.45;
+  color: var(--hp-muted);
+}
+
+@media (max-width: 1080px) {
+  .hp-menu__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 809px) {
+  .hp-menu {
+    padding: 64px 0 44px;
+  }
+
+  .hp-menu__header {
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+
+  .hp-menu__tabs {
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .hp-menu__tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hp-menu__tab {
+    height: 42px;
+    padding: 0 18px;
+    font-size: 14px;
+  }
+}
