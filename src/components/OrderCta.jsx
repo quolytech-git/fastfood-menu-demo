@@ -1,5 +1,6 @@
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ORDER_CTA_ASSETS, ORDER_ONLINE_URL } from '../data/hotpressData';
+import { ORDER_CTA_ASSETS } from '../data/hotpressData';
 import { HP_EASE, Reveal } from './MotionPrimitives';
 import './OrderCta.css';
 
@@ -27,14 +28,12 @@ export function OrderCta() {
               </p>
 
               <div className="hp-order-cta__actions">
-                <a
-                  href={ORDER_ONLINE_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/order"
                   className="hp-btn hp-btn--dark hp-btn--lg"
                 >
                   Order online
-                </a>
+                </Link>
                 <a
                   href="#locations"
                   onClick={scrollToLocations}

@@ -1,6 +1,7 @@
 import { useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { HERO_ASSETS, ORDER_ONLINE_URL } from '../data/hotpressData';
+import { HERO_ASSETS } from '../data/hotpressData';
 import { HP_EASE } from './MotionPrimitives';
 import './Hero.css';
 
@@ -68,14 +69,12 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.32, ease: HP_EASE }}
         >
-          <a
-            href={ORDER_ONLINE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/order"
             className="hp-btn hp-btn--primary hp-btn--lg"
           >
             Order online
-          </a>
+          </Link>
           <a
             href="#menu"
             onClick={scrollToMenu}
