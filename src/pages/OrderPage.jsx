@@ -13,6 +13,7 @@ import './OrderPage.css';
 export function OrderPage() {
   const { clearCart, totals } = useCart();
   const [placedOrder, setPlacedOrder] = useState(null);
+  const [isBagVisible, setIsBagVisible] = useState(false);
   const bagRef = useRef(null);
 
   useEffect(() => {
@@ -22,6 +23,23 @@ export function OrderPage() {
       document.title = 'Tirona · Smash burgers under pressure';
     };
   }, []);
+
+  useEffect(() => {
+    const el = bagRef.current;
+    if (!el || placedOrder) {
+      setIsBagVisible(false);
+      return undefined;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsBagVisible(entry.isIntersecting);
+      },
+      { threshold: 0.15 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [placedOrder]);
 
   const handlePlaceOrder = (orderDetails) => {
     const ticketId = `TR-${Math.floor(1000 + Math.random() * 9000)}`;
@@ -83,7 +101,7 @@ export function OrderPage() {
       </div>
 
       {/* Mobile sticky bag summary bar */}
-      {!placedOrder && totals.count > 0 && (
+      {!placedOrder && totals.count > 0 && !isBagVisible && (
         <div className="hp-order-mobile-bar">
           <button
             type="button"
