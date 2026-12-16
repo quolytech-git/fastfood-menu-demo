@@ -238,18 +238,28 @@
     align-items: center;
     margin-top: 20px;
     margin-bottom: 24px;
+    gap: 12px;
+  }
+
+  .hp-locations__stat {
+    gap: 12px;
   }
 
   .hp-locations__stat-num {
-    font-size: 50px;
+    font-size: 46px;
   }
 
   .hp-locations__stat-main {
-    font-size: 14.5px;
+    font-size: 14px;
   }
 
   .hp-locations__stat-sub {
-    font-size: 13.5px;
+    font-size: 13px;
+  }
+
+  .hp-carousel-btn {
+    width: 42px;
+    height: 42px;
   }
 
   .hp-locations__track {
@@ -259,20 +269,31 @@
   }
 
   .hp-location-card {
-    flex: 0 0 84vw;
+    flex: 0 0 85vw;
+  }
+
+  .hp-location-card__status {
+    top: 12px;
+    left: 12px;
+    padding: 6px 11px;
+    font-size: 12.5px;
   }
 
   .hp-location-card__body {
-    padding: 22px 20px 24px;
-    gap: 16px;
+    padding: 20px 18px 22px;
+    gap: 14px;
   }
 
   .hp-location-card__name {
-    font-size: 32px;
+    font-size: 30px;
   }
 
   .hp-location-card__meta {
-    grid-template-columns: 1fr;
-    gap: 10px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .hp-location-card__btn {
+    align-self: stretch;
   }
 }

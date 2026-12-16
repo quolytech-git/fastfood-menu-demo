@@ -122,14 +122,19 @@
     align-items: center;
     margin-top: 20px;
     margin-bottom: 24px;
+    gap: 12px;
+  }
+
+  .hp-guests__stat {
+    gap: 12px;
   }
 
   .hp-guests__stat-num {
-    font-size: 50px;
+    font-size: 46px;
   }
 
   .hp-guests__stat-sub {
-    font-size: 13.5px;
+    font-size: 13px;
   }
 
   .hp-guests__track {
@@ -139,10 +144,14 @@
   }
 
   .hp-guest-card {
-    flex: 0 0 72vw;
+    flex: 0 0 74vw;
+  }
+
+  .hp-guest-card__overlay {
+    padding: 16px 16px 18px;
   }
 
   .hp-guest-card__quote {
-    font-size: 16.5px;
+    font-size: 16px;
   }
 }
