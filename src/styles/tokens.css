@@ -1,0 +1,76 @@
+@font-face {
+  font-family: 'Titan One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/titanone/v17/mFTzWbsGxbbS_J5cQcjyljIn2Etikg.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://framerusercontent.com/third-party-assets/fontshare/wf/F5RLVZAAIFTTOUZCAGXSRHZGXKIH5EXB/IU4JRATO5NXUAJNVPECD46XUNDJVGCZY/HI3GXDQAABUJ5YHSPOI3V5JTNTJ4PCRR.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('https://framerusercontent.com/third-party-assets/fontshare/wf/RJX4LSNI55LNZ6QWGQALARVRCFUYJDBE/HQPW4MP6HXPYZKXF6CFWGJ6ZOJBHKM3X/UHPKREF72UMVMQSKHPDQ42AVOZPICLOJ.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('https://framerusercontent.com/third-party-assets/fontshare/wf/RJX4LSNI55LNZ6QWGQALARVRCFUYJDBE/HQPW4MP6HXPYZKXF6CFWGJ6ZOJBHKM3X/UHPKREF72UMVMQSKHPDQ42AVOZPICLOJ.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://framerusercontent.com/third-party-assets/fontshare/wf/YSKLU24545WP65XCD7ZVOFPD6AKR3JSM/SPF276V6UKGPA6W5ZNFTEWBJXRSQNXCR/7BTLO3ZVFMNDGT63YATXTEALTKTYZUZG.woff2') format('woff2');
+}
+
+:root {
+  /* Core brand palette */
+  --hp-bg: #0b0c0e;
+  --hp-surface: #131518;
+  --hp-surface-elevated: #1b1e22;
+  --hp-cream: #f5f2ea;
+  --hp-cream-soft: #efebe2;
+  --hp-muted: #b0b3b8;
+  --hp-subtle: #868a90;
+  --hp-yellow: #ffc124;
+  --hp-yellow-hover: #ffd04d;
+  --hp-green: #57c46b;
+  --hp-green-bg: rgba(87, 196, 107, 0.14);
+
+  /* Borders & dividers */
+  --hp-border: rgba(255, 255, 255, 0.12);
+  --hp-border-soft: rgba(255, 255, 255, 0.06);
+  --hp-divider: rgba(242, 238, 230, 0.14);
+  --hp-divider-footer: rgba(255, 255, 255, 0.1);
+  --hp-answer-text: rgba(242, 238, 230, 0.68);
+  --hp-tray-border: rgba(255, 193, 36, 0.28);
+
+  /* Typography */
+  --hp-font-display: 'Titan One', Impact, sans-serif;
+  --hp-font-body: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Motion */
+  --hp-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout */
+  --hp-max-width: 1200px;
+  --hp-nav-max-width: 1280px;
+  --hp-radius-lg: 24px;
+  --hp-radius-md: 20px;
+  --hp-radius-pill: 999px;
+}
