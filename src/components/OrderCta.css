@@ -1,0 +1,147 @@
+.hp-order-cta {
+  padding: 20px 0 72px;
+}
+
+.hp-order-cta__card {
+  background-color: var(--hp-yellow);
+  color: var(--hp-bg);
+  border-radius: var(--hp-radius-lg);
+  padding: 56px 52px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.hp-order-cta__left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.hp-order-cta__title {
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: 66px;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--hp-bg);
+}
+
+.hp-order-cta__copy {
+  font-family: var(--hp-font-body);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.5;
+  color: rgba(11, 12, 14, 0.8);
+  max-width: 420px;
+}
+
+.hp-order-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.hp-order-cta__right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hp-order-cta__box-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.hp-order-cta__box-img {
+  width: 100%;
+  max-width: 390px;
+  height: auto;
+  filter: drop-shadow(0 24px 30px rgba(11, 12, 14, 0.28));
+}
+
+.hp-order-cta__modes {
+  display: flex;
+  flex-direction: column;
+}
+
+.hp-order-cta__mode {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  border-top: 1px solid rgba(11, 12, 14, 0.16);
+}
+
+.hp-order-cta__mode:last-child {
+  border-bottom: 1px solid rgba(11, 12, 14, 0.16);
+}
+
+.hp-order-cta__mode-title {
+  font-family: var(--hp-font-display);
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 1;
+  color: var(--hp-bg);
+  flex-shrink: 0;
+}
+
+.hp-order-cta__mode-desc {
+  font-family: var(--hp-font-body);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.4;
+  color: rgba(11, 12, 14, 0.78);
+  text-align: right;
+}
+
+@media (max-width: 960px) {
+  .hp-order-cta__card {
+    grid-template-columns: 1fr;
+    padding: 40px 32px;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 809px) {
+  .hp-order-cta {
+    padding: 12px 0 48px;
+  }
+
+  .hp-order-cta__card {
+    padding: 34px 20px 28px;
+    gap: 28px;
+  }
+
+  .hp-order-cta__title {
+    font-size: 37.4px;
+  }
+
+  .hp-order-cta__copy {
+    font-size: 16px;
+  }
+
+  .hp-order-cta__actions {
+    width: 100%;
+  }
+
+  .hp-order-cta__actions .hp-btn {
+    width: 100%;
+  }
+
+  .hp-order-cta__mode {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .hp-order-cta__mode-desc {
+    text-align: left;
+  }
+}
