@@ -1,10 +1,11 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   MENU_ITEMS,
-  ORDER_ONLINE_URL,
   TRAY_ASSETS,
 } from '../data/hotpressData';
+import { useCart } from '../context/CartContext';
 import { LeafIcon, PlusIcon } from './Icons';
 import { AnimatedPrice, HP_EASE, Reveal } from './MotionPrimitives';
 import './TrayBuilder.css';
@@ -12,10 +13,17 @@ import './TrayBuilder.css';
 export function TrayBuilder() {
   const burgers = MENU_ITEMS.Burgers;
   const [selectedId, setSelectedId] = useState(burgers[0].id);
+  const navigate = useNavigate();
+  const { addBurgerTray } = useCart();
 
   const selectedBurger =
     burgers.find((burger) => burger.id === selectedId) || burgers[0];
   const trayTotal = selectedBurger.price + TRAY_ASSETS.addOnPrice;
+
+  const handleOrderTray = () => {
+    addBurgerTray(selectedBurger);
+    navigate('/order');
+  };
 
   return (
     <section id="tray" className="hp-tray">
@@ -150,14 +158,13 @@ export function TrayBuilder() {
                   value={trayTotal}
                   className="hp-tray__price"
                 />
-                <a
-                  href={ORDER_ONLINE_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  onClick={handleOrderTray}
                   className="hp-btn hp-btn--primary hp-btn--lg"
                 >
                   Order this tray
-                </a>
+                </button>
               </div>
             </div>
           </div>
