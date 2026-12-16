@@ -830,6 +830,10 @@ export const LEGAL_PAGES = {
         body: 'Tirona Burger Company Management, Rruga Ismail Qemali 14, Tirana.',
       },
       {
+        heading: 'DESIGN & ENGINEERING',
+        body: 'Made by Quolytech — https://quolytech.com/',
+      },
+      {
         heading: 'DISPUTE RESOLUTION',
         body: 'We prefer resolving guest issues directly at the counter or via hello@tirona.al.',
       },
