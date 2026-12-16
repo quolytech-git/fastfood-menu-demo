@@ -1,14 +1,16 @@
-# Hotpress · React Replica
+# Tirona · Albanian Smash Burgers
 
-A detailed React + Framer Motion replica of [Hotpress](https://hotpress.framer.website/), built with Vite and React Router.
+An interactive React + Framer Motion web experience for **Tirona**, an Albanian smash-burger brand across five kitchens (`Blloku`, `Pazari i Ri`, `Liqeni`, `Durrës`, `Shkodra`).
+
+Built by [Quolytech](https://quolytech.com/).
 
 ## Features
 
-- **Typography & Tokens**: `Titan One` display headings and `Archivo` UI typography with exact dark surface palette (`#0b0c0e`, `#131518`, `#ffc124`, `#f5f2ea`).
-- **Hero & Marquee**: Layered hero burgers with rising steam animations, parallax depth, and tilted continuous marquee tape.
-- **Ball, Press, Stack**: Scroll-linked sticky horizontal showcase with outline-to-solid word transitions and 10-layer burger stack compression.
-- **Menu & Tray Builder**: Tabbed menu (`Burgers`, `Sides`, `Shakes`, `Dips`) with mobile swipe progress bar, plus an interactive Tray Builder with live animated pricing.
-- **Carousels & FAQ**: Count-up stats (`5` kitchens, `4.8` rating), prev/next carousels, custom burger-icon FAQ accordion, and legal subpages (`/legal/privacy`, `/legal/terms`, `/legal/imprint`).
+- **Typography & Tokens**: `Titan One` display headings and `Archivo` UI typography with `#0b0c0e`, `#131518`, `#ffc124`, and `#f5f2ea` palette.
+- **Hero & Marquee**: Layered hero burgers with rising steam wisps, parallax depth, and tilted continuous marquee tape.
+- **Ball, Press, Stack**: Scroll-linked sticky horizontal showcase with outline-to-solid word transitions and 5-layer burger assembly.
+- **Expanded 39-Item Menu & Tray Builder**: 12 Burgers, 9 Sides, 9 Shakes, and 9 Dips with mobile swipe slider progress bar (`01 / 12`), plus an interactive 12-burger Tray Builder with animated pricing.
+- **Locations, Reviews, FAQ & Legal**: Count-up stats (`5` kitchens, `4.8` rating), prev/next carousels, burger-icon FAQ accordion, yellow Order CTA card, `TIR[Burger]NA` footer with Quolytech link, and legal routes (`/legal/privacy`, `/legal/terms`, `/legal/imprint`).
 
 ## Local Development
 
