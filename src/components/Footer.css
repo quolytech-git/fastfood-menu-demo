@@ -154,11 +154,35 @@
   gap: 16px;
 }
 
-.hp-footer__copyright {
+.hp-footer__bottom-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+}
+
+.hp-footer__copyright,
+.hp-footer__credit {
   font-family: var(--hp-font-body);
   font-weight: 400;
   font-size: 14px;
   color: var(--hp-subtle);
+}
+
+.hp-footer__quolytech {
+  font-weight: 700;
+  color: var(--hp-yellow);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(255, 193, 36, 0.4);
+  transition:
+    color 0.2s var(--hp-ease),
+    text-decoration-color 0.2s var(--hp-ease);
+}
+
+.hp-footer__quolytech:hover {
+  color: var(--hp-yellow-hover);
+  text-decoration-color: var(--hp-yellow-hover);
 }
 
 .hp-footer__legal-links {

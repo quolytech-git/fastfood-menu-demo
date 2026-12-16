@@ -26,16 +26,16 @@ export function Footer() {
   return (
     <footer className="hp-footer">
       <div className="hp-container hp-footer__inner">
-        {/* Giant H[Burger]TPRESS wordmark graphic */}
+        {/* Giant TIR[Burger]NA wordmark graphic */}
         <motion.div
           className="hp-footer__giant-wrap"
           initial={{ opacity: 0, y: 28 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.7, ease: HP_EASE }}
-          aria-label="Hotpress"
+          aria-label="Tirona"
         >
-          <span className="hp-footer__giant-letter">H</span>
+          <span className="hp-footer__giant-letter">TIR</span>
           <span className="hp-footer__giant-burger">
             <img
               src={HERO_ASSETS.centerBurger.src}
@@ -43,14 +43,14 @@ export function Footer() {
               loading="lazy"
             />
           </span>
-          <span className="hp-footer__giant-letter">TPRESS</span>
+          <span className="hp-footer__giant-letter">NA</span>
         </motion.div>
 
         {/* Middle 5-column layout */}
         <div className="hp-footer__mid">
           <div className="hp-footer__brand-col">
             <p className="hp-footer__tagline">
-              Smash burgers pressed one at a time in five kitchens across town.
+              Smash burgers pressed one at a time in five kitchens across Albania.
             </p>
             <div className="hp-footer__socials">
               <a
@@ -58,7 +58,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hp-footer__social-btn"
-                aria-label="Hotpress on Instagram"
+                aria-label="Tirona on Instagram"
               >
                 <InstagramIcon size={18} />
               </a>
@@ -67,7 +67,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hp-footer__social-btn"
-                aria-label="Hotpress on TikTok"
+                aria-label="Tirona on TikTok"
               >
                 <TikTokIcon size={18} />
               </a>
@@ -76,7 +76,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hp-footer__social-btn"
-                aria-label="Hotpress on Facebook"
+                aria-label="Tirona on Facebook"
               >
                 <FacebookIcon size={18} />
               </a>
@@ -107,9 +107,22 @@ export function Footer() {
 
         {/* Bottom Legal Bar */}
         <div className="hp-footer__bottom">
-          <span className="hp-footer__copyright">
-            © 2026 Hotpress Burger Company
-          </span>
+          <div className="hp-footer__bottom-meta">
+            <span className="hp-footer__copyright">
+              © 2026 Tirona Burger Company
+            </span>
+            <span className="hp-footer__credit">
+              Made by{' '}
+              <a
+                href="https://quolytech.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hp-footer__quolytech"
+              >
+                Quolytech
+              </a>
+            </span>
+          </div>
           <div className="hp-footer__legal-links">
             <Link to="/legal/privacy" className="hp-footer__legal-link">
               Privacy
