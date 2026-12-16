@@ -128,7 +128,8 @@
   flex-wrap: wrap;
   justify-content: center;
   gap: 10px;
-  margin-bottom: 34px;
+  max-width: 680px;
+  margin: 0 auto 34px;
 }
 
 .hp-tray__pill {
