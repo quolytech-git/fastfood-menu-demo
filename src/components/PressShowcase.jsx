@@ -6,10 +6,10 @@ import './PressShowcase.css';
 function StackLayer({ layer, scrollYProgress }) {
   const y = useTransform(
     scrollYProgress,
-    [0.62, 0.92],
+    [0.64, 0.89],
     [layer.offsetSpread, layer.offsetStacked]
   );
-  const scale = useTransform(scrollYProgress, [0.62, 0.92], [1.03, 1]);
+  const opacity = useTransform(scrollYProgress, [0.89, 0.94], [1, 0]);
 
   return (
     <motion.img
@@ -18,7 +18,7 @@ function StackLayer({ layer, scrollYProgress }) {
       className="hp-press__stack-layer"
       style={{
         y,
-        scale,
+        opacity,
         zIndex: layer.zIndex,
         width: layer.width,
       }}
@@ -62,10 +62,16 @@ export function PressShowcase() {
   );
   const stackFillOpacity = useTransform(scrollYProgress, [0.64, 0.82, 1], [0.15, 1, 1]);
 
-  // Subtle product depth motion per chapter
-  const ballFloatY = useTransform(scrollYProgress, [0, 0.28], [0, -18]);
-  const pressSmashY = useTransform(scrollYProgress, [0.32, 0.48, 0.62], [-26, 4, 0]);
-  const pressSmashScale = useTransform(scrollYProgress, [0.34, 0.48], [1.04, 0.98]);
+  // Chapter 1: BALL motion
+  const ballFloatY = useTransform(scrollYProgress, [0, 0.28], [0, -16]);
+
+  // Chapter 2: PRESS smash iron pressing down onto the lacy patty
+  const pressIronY = useTransform(scrollYProgress, [0.32, 0.46, 0.6], [-48, -14, -18]);
+  const pattyScaleX = useTransform(scrollYProgress, [0.36, 0.48], [0.94, 1.03]);
+
+  // Chapter 3: Final assembled Double crossfade once layers compress
+  const finishedBurgerOpacity = useTransform(scrollYProgress, [0.89, 0.95], [0, 1]);
+  const finishedBurgerScale = useTransform(scrollYProgress, [0.89, 0.96], [0.95, 1]);
 
   const [ballChapter, pressChapter, stackChapter] = PRESS_CHAPTERS;
 
@@ -120,34 +126,30 @@ export function PressShowcase() {
                 </motion.span>
               </div>
 
-              <div className="hp-press__steam-wrap" aria-hidden="true">
+              <div className="hp-press__press-rig">
                 <motion.img
-                  src={pressChapter.steamPrimary}
+                  src={pressChapter.steamLeft}
                   alt=""
-                  className="hp-press__steam"
-                  animate={{ y: [6, -24, 6], opacity: [0.22, 0.46, 0.22] }}
-                  transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
+                  aria-hidden="true"
+                  className="hp-press__steam-left"
+                  animate={{ x: [4, -22, 4], opacity: [0.25, 0.58, 0.25] }}
+                  transition={{ duration: 4.4, repeat: Infinity, ease: 'easeInOut' }}
                 />
+
                 <motion.img
-                  src={pressChapter.steamSecondary}
-                  alt=""
-                  className="hp-press__steam hp-press__steam--alt"
-                  animate={{ y: [4, -28, 4], opacity: [0.14, 0.36, 0.14] }}
-                  transition={{
-                    duration: 6.8,
-                    delay: 1,
-                    repeat: Infinity,
-                    ease: 'easeInOut',
-                  }}
+                  src={pressChapter.pressImage}
+                  alt="Cast-iron smash burger press"
+                  className="hp-press__iron"
+                  style={{ y: pressIronY }}
+                />
+
+                <motion.img
+                  src={pressChapter.pattyImage}
+                  alt={pressChapter.alt}
+                  className="hp-press__patty"
+                  style={{ scaleX: pattyScaleX }}
                 />
               </div>
-
-              <motion.div
-                className="hp-press__visual hp-press__visual--press"
-                style={{ y: pressSmashY, scale: pressSmashScale }}
-              >
-                <img src={pressChapter.image} alt={pressChapter.alt} />
-              </motion.div>
             </div>
 
             <ChapterSpecs specs={pressChapter.specs} />
@@ -168,6 +170,15 @@ export function PressShowcase() {
                 </motion.span>
               </div>
 
+              <motion.img
+                src={stackChapter.steam}
+                alt=""
+                aria-hidden="true"
+                className="hp-press__stack-steam"
+                animate={{ y: [6, -16, 6], opacity: [0.2, 0.44, 0.2] }}
+                transition={{ duration: 5.8, repeat: Infinity, ease: 'easeInOut' }}
+              />
+
               <div className="hp-press__stack-layers">
                 {stackChapter.layers.map((layer) => (
                   <StackLayer
@@ -176,6 +187,16 @@ export function PressShowcase() {
                     scrollYProgress={scrollYProgress}
                   />
                 ))}
+
+                <motion.img
+                  src={stackChapter.finishedImage}
+                  alt="Finished stacked Double burger"
+                  className="hp-press__stack-finished"
+                  style={{
+                    opacity: finishedBurgerOpacity,
+                    scale: finishedBurgerScale,
+                  }}
+                />
               </div>
             </div>
 
