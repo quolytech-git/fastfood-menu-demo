@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { useLocation, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { BurgerPressIcon } from './Icons';
-import { NAV_LINKS, ORDER_ONLINE_URL } from '../data/hotpressData';
+import { NAV_LINKS } from '../data/hotpressData';
 import './Navbar.css';
 
 export function Navbar({ isMobileOpen, onToggleMobile }) {
@@ -91,14 +91,12 @@ export function Navbar({ isMobileOpen, onToggleMobile }) {
         </nav>
 
         <div className="hp-nav__actions">
-          <a
-            href={ORDER_ONLINE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/order"
             className="hp-btn hp-btn--primary hp-btn--md hp-nav__cta"
           >
             Order online
-          </a>
+          </Link>
 
           <button
             type="button"

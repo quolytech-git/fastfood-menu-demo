@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { useLocation, useNavigate } from 'react-router-dom';
-import { NAV_LINKS, ORDER_ONLINE_URL } from '../data/hotpressData';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { NAV_LINKS } from '../data/hotpressData';
 import { HP_EASE } from './MotionPrimitives';
 import './MobileMenu.css';
 
@@ -82,15 +82,13 @@ export function MobileMenu({ isOpen, onClose }) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.32, delay: 0.28, ease: HP_EASE }}
             >
-              <a
-                href={ORDER_ONLINE_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                to="/order"
                 className="hp-btn hp-btn--primary hp-btn--lg hp-mobile-menu__cta"
                 onClick={onClose}
               >
                 Order online
-              </a>
+              </Link>
             </motion.div>
           </div>
         </motion.div>
