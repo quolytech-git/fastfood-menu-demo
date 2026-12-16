@@ -194,6 +194,10 @@
   color: var(--hp-muted);
 }
 
+.hp-menu__mobile-progress {
+  display: none;
+}
+
 @media (max-width: 1080px) {
   .hp-menu__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -224,5 +228,64 @@
     height: 42px;
     padding: 0 18px;
     font-size: 14px;
+  }
+
+  .hp-menu__grid {
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 82%;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-inline: -20px;
+    padding-inline: 20px;
+    scrollbar-width: none;
+  }
+
+  .hp-menu__grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hp-menu-card {
+    scroll-snap-align: start;
+    min-height: 380px;
+    padding: 20px 20px 24px;
+  }
+
+  .hp-menu-card__title {
+    font-size: 28px;
+  }
+
+  .hp-menu__mobile-progress {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .hp-menu__progress-track {
+    flex: 1;
+    height: 3px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.14);
+    overflow: hidden;
+  }
+
+  .hp-menu__progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    background-color: var(--hp-yellow);
+    transition: width 0.2s var(--hp-ease);
+  }
+
+  .hp-menu__progress-counter {
+    font-family: var(--hp-font-body);
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--hp-subtle);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
   }
 }

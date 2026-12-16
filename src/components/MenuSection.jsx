@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { MENU_CATEGORIES, MENU_ITEMS, formatPrice } from '../data/hotpressData';
 import { LeafIcon } from './Icons';
@@ -7,7 +7,38 @@ import './MenuSection.css';
 
 export function MenuSection() {
   const [activeTab, setActiveTab] = useState('Burgers');
+  const [activeSlide, setActiveSlide] = useState(0);
+  const [scrollRatio, setScrollRatio] = useState(0);
+  const trackRef = useRef(null);
   const items = MENU_ITEMS[activeTab] || [];
+
+  useEffect(() => {
+    setActiveSlide(0);
+    setScrollRatio(0);
+    if (trackRef.current) {
+      trackRef.current.scrollTo({ left: 0, behavior: 'auto' });
+    }
+  }, [activeTab]);
+
+  const handleTrackScroll = () => {
+    const el = trackRef.current;
+    if (!el) return;
+    const maxScroll = el.scrollWidth - el.clientWidth;
+    if (maxScroll <= 0) {
+      setScrollRatio(0);
+      setActiveSlide(0);
+      return;
+    }
+    const ratio = Math.min(Math.max(el.scrollLeft / maxScroll, 0), 1);
+    setScrollRatio(ratio);
+    const nextSlide = Math.round(ratio * Math.max(items.length - 1, 0));
+    setActiveSlide(nextSlide);
+  };
+
+  const formattedCurrent = String(activeSlide + 1).padStart(2, '0');
+  const formattedTotal = String(items.length).padStart(2, '0');
+  const minFill = items.length > 0 ? 100 / items.length : 100;
+  const fillWidth = minFill + scrollRatio * (100 - minFill);
 
   return (
     <section id="menu" className="hp-menu">
@@ -47,6 +78,8 @@ export function MenuSection() {
         <AnimatePresence mode="wait">
           <motion.div
             key={activeTab}
+            ref={trackRef}
+            onScroll={handleTrackScroll}
             className="hp-menu__grid"
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
@@ -100,6 +133,18 @@ export function MenuSection() {
             ))}
           </motion.div>
         </AnimatePresence>
+
+        <div className="hp-menu__mobile-progress" aria-hidden="true">
+          <div className="hp-menu__progress-track">
+            <div
+              className="hp-menu__progress-fill"
+              style={{ width: `${fillWidth}%` }}
+            />
+          </div>
+          <span className="hp-menu__progress-counter">
+            {formattedCurrent} / {formattedTotal}
+          </span>
+        </div>
       </div>
     </section>
   );
